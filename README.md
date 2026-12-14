@@ -27,6 +27,12 @@ Welcome! This repository contains Magisk-patched `init_boot` files for the Googl
 ```bash
 python pixel_flash_tool.py
 ```
+## Note: Complete Installation in Magisk App
+1. Once your phone turns on normally, install and open the Magisk app.
+2. If a popup appears saying **"Requires Additional Setup"**, click **CANCEL** (do not click OK).
+3. On the Magisk home screen, click the **Install** button next to Magisk.
+4. Choose **Direct Install (Recommended)** from the options and tap **LET'S GO**.
+5. Once the installation process is finished, tap the **Reboot** button in the bottom right corner.
 
 ### What it does
 1. Detects if the device is in normal (adb) or fastboot mode.
@@ -57,7 +63,7 @@ After the flashing is done, type this command to restart your phone:
 fastboot reboot
 ```
 
-### Step 5: Complete Installation in Magisk App
+## Note: Complete Installation in Magisk App
 1. Once your phone turns on normally, install and open the Magisk app.
 2. If a popup appears saying **"Requires Additional Setup"**, click **CANCEL** (do not click OK).
 3. On the Magisk home screen, click the **Install** button next to Magisk.
