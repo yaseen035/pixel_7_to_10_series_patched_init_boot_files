@@ -20,7 +20,7 @@ Welcome! This repository contains Magisk-patched `init_boot` files for the Googl
 
 ### Setup
 1. Clone this repository.
-2. Place `pixel_flash_tool.py` in the repository root (same folder as `Magisk-v30.7.apk`).
+2. Open the`pixel_flash_tool.py` and select 1 to flash the rooted init_boot, or select 2 for original init_boot to lock bootloader and revert back to original condition.
 3. Connect your phone via USB with USB debugging enabled.
 
 ### Run
